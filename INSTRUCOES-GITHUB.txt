@@ -1,0 +1,8 @@
+CLIMA TÉCNICO — PACOTE PARA GITHUB
+
+IMPORTANTE: extraia o ZIP e envie o CONTEÚDO desta pasta para a raiz do repositório, não envie o ZIP como arquivo único.
+A pasta .github começa com ponto e pode ficar oculta no Android. Ela está incluída neste ZIP no caminho exato .github/workflows/build-apk.yml. Não renomeie para github.
+
+No Samsung: abra Meus Arquivos > menu (⋮) > Configurações > ative “Mostrar arquivos ocultos do sistema” (o nome pode variar). Se ainda não conseguir enviar a pasta oculta pelo app, use o Chrome em modo computador e crie o arquivo .github/workflows/build-apk.yml pelo site do GitHub.
+
+ESTADO DO APP: esta é a base Android anterior, com 5 fichas de demonstração. Ainda não contém todos os diagnósticos dos dois PDFs. Não considere este pacote como versão final de conteúdo.
