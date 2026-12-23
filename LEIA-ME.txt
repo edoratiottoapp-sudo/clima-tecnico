@@ -1,8 +1,0 @@
-CLIMA TÉCNICO - PROJETO ANDROID
-
-Este projeto gera um APK de demonstração por GitHub Actions.
-No repositório GitHub, envie o CONTEÚDO desta pasta (não o ZIP como um único arquivo), preservando os caminhos.
-Depois abra a aba Actions, escolha "Gerar APK Android", toque em "Run workflow" e aguarde a execução.
-Ao terminar, abra a execução concluída e baixe o artefato "Clima-Tecnico-APK". Extraia o ZIP baixado para obter app-debug.apk.
-
-O app inicial contém cinco fichas de diagnóstico e funciona offline. É uma versão inicial; não substitui manual do fabricante nem procedimentos de segurança.
